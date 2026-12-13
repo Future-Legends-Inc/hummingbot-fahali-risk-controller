@@ -1,0 +1,9 @@
+# ENG-303: Zero-key Binance paper-trade simulation config for Hummingbot + Fahali Risk Controller
+connector_name: binance_paper_trade
+trading_pair: BTC-USDT
+base_spread: 0.002
+fahali_mcp_url: https://mcp.fahaliai.com/mcp/core
+fahali_sandbox_url: https://mcp.fahaliai.com/mcp/sandbox
+elevated_spread_multiplier: 2.0
+hedge_spread_multiplier: 3.5
+pause_buy_on_hedge: true
